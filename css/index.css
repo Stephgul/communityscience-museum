@@ -313,3 +313,10 @@
     grid-template-columns: 1fr;
   }
 }
+/* Improve keyboard navigation accessibility */
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 4px;
+    box-shadow: 0 0 0 6px #0a3641;
+}
